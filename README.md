@@ -21,7 +21,7 @@
 日程、待办、项目、黄历、便签和 AI 小秘书，收在任务栏旁边的一个面板里；16 个桌面组件会自动排成对齐的列，自定义任务栏时钟把今天放在桌面上。数据留在本机，单文件，不登录。
 
 <p align="center">
-  <img src="assets/showcase-v330.png" width="100%" alt="UCalendar 主面板：月历、日程、待办、黄历、天气">
+  <img src="assets/showcase-v360.png" width="100%" alt="UCalendar 3.6 主面板：日期卡、黄历、日程、待办、月历与天气">
 </p>
 
 <p align="center"><sub>点一下任务栏时钟，今天就在眼前。</sub></p>
@@ -46,13 +46,13 @@
 ## WIDGETS
 
 <p align="center">
-  <img src="assets/widgets-v320.png" width="100%" alt="UCalendar 16 个桌面组件：月历、日程、天气、番茄钟、便签、倒计时、世界时钟、秒表、时间进度、项目、股票、音乐、每日打卡、系统监控、课程表、剪贴板历史">
+  <img src="assets/widgets-v360.png" width="100%" alt="UCalendar 16 个桌面组件：月历、日程、天气、番茄钟、便签、倒计时、世界时钟、秒表、时间进度、项目、股票、音乐、每日打卡、系统监控、课程表、剪贴板历史">
 </p>
 
 ## PRINCIPLES
 
 - **Local first** — 数据默认在自己的磁盘上；没有账号，没有云同步。
-- **Small on purpose** — 单文件 12.3 MB，双击运行，删掉 exe 即卸载。
+- **Small on purpose** — 单文件 13.1 MB，双击运行，删掉 exe 即卸载。
 - **Boring tech** — Tauri + Rust + React + SQLite；稳定比新潮重要。
 
 ## STACK
