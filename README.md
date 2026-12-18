@@ -18,22 +18,13 @@
 
 日程、待办、项目、黄历、便签、AI 秘书、内置浏览器与音乐播放，收在任务栏旁边的一个面板里；16 个桌面组件会自动排成对齐的列，自定义任务栏时钟把今天放在桌面上。数据留在本机，单文件，不登录。
 
-**当前版本 v3.11.1 稳定正式版**：重点优化打开速度、窗口复用与内存回收，并修复多处状态与竞态问题。
+**当前版本 v3.11.2 稳定正式版**：3.11 稳定性专项集中修复截图选窗黑图、番茄钟隐藏挂起后到点失效与时钟停滞，体验更顺。
 
 <p align="center">
   <img src="assets/showcase-v311.png" width="100%" alt="UCalendar 3.11.1 主面板：日期卡、黄历、日程、待办、月历与天气">
 </p>
 
 <p align="center"><sub>点一下任务栏时钟，今天就在眼前。</sub></p>
-
-## 版本
-
-- **UCalendar Pro** — 16 个桌面组件 · 28 套主题 · 项目管理 / 便签管理 / 微信机器人 · 自定义任务栏时钟 · 内置浏览器 / 网页助手 · 日迹 / 时间册导出 / 今日节奏 · 每日打卡 / 系统监控 / 课程表 / 剪贴板历史 / 音乐下载
-- **UCalendar Lite** — 6 个桌面组件 · 6 套主题 · 永久免费，保留日程 / 待办 / 月历 / 黄历 / 便签与 AI 秘书
-
-[下载 Pro](https://github.com/tobaba/UCalendar/releases/latest) &nbsp;·&nbsp;
-[下载 Lite](https://github.com/tobaba/ucalendar-lite/releases/latest) &nbsp;·&nbsp;
-[版本对比](https://tobaba.github.io/ucalendar-site/#editions)
 
 ## 桌面组件
 
