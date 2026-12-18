@@ -9,8 +9,6 @@
   &nbsp;·&nbsp;
   <a href="https://github.com/tobaba/ucalendar-lite"><b>UCalendar Lite</b></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/tobaba?tab=repositories"><b>全部仓库</b></a>
-  &nbsp;·&nbsp;
   <a href="mailto:tobestway@foxmail.com"><b>联系</b></a>
 </p>
 
