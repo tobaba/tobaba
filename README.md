@@ -5,9 +5,7 @@
 <p align="center">
   <a href="https://tobaba.github.io/ucalendar-site/"><b>官网</b></a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/tobaba/UCalendar"><b>UCalendar Pro</b></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/tobaba/ucalendar-lite"><b>UCalendar Lite</b></a>
+  <a href="https://github.com/tobaba/UCalendar"><b>UCalendar</b></a>
   &nbsp;·&nbsp;
   <a href="mailto:tobestway@foxmail.com"><b>联系</b></a>
 </p>
@@ -16,12 +14,12 @@
 
 独立开发者，做 Windows 桌面工具。现在主要在做 **UCalendar**。
 
-日程、待办、项目、黄历、便签、AI 秘书、内置浏览器、截图录屏与音乐播放，收在任务栏旁边的一个面板里；16 个桌面组件会自动排成对齐的列，自定义任务栏时钟把今天放在桌面上。**UCalendar Pro 与 Lite 都是单文件绿色版：不登录、无广告、不是订阅，数据本地存储（本机 SQLite）。**
+日程、待办、项目、黄历、便签、AI 秘书、内置浏览器、截图录屏与音乐播放，收在任务栏旁边的一个面板里；16 个桌面组件会自动排成对齐的列，自定义任务栏时钟把今天放在桌面上。**UCalendar 是单文件绿色版：不登录、无广告、不是订阅，数据本地存储（本机 SQLite）。**
 
-**当前版本 v3.12.0 正式版**：新增截图录屏（MP4 / GIF、录屏缩放与点击特效），截图工具条改为两行紧凑布局。
+**当前版本 v3.12.2 正式版**：录屏新增文字 / 图片水印签章，贴图右键新增分组与旋转翻转子菜单，截图文字标注与取色增强。
 
 <p align="center">
-  <img src="assets/showcase-v311.png" width="100%" alt="UCalendar 主面板：日期卡、黄历、日程、待办、月历与天气">
+  <img src="assets/showcase-v312.png" width="100%" alt="UCalendar 主面板：日期卡、黄历、日程、待办、月历与天气">
 </p>
 
 <p align="center"><sub>点一下任务栏时钟，今天就在眼前。</sub></p>
@@ -29,13 +27,13 @@
 ## 桌面组件
 
 <p align="center">
-  <img src="assets/widgets-v311.png" width="100%" alt="UCalendar 16 个桌面组件：月历、日程、天气、番茄钟、便签、倒计时、世界时钟、秒表、时间进度、项目、股票、音乐、每日打卡、系统监控、课程表、剪贴板历史">
+  <img src="assets/widgets-v312.png" width="100%" alt="UCalendar 16 个桌面组件：月历、日程、天气、番茄钟、便签、倒计时、世界时钟、秒表、时间进度、项目、股票、音乐、每日打卡、系统监控、课程表、剪贴板历史">
 </p>
 
 ## 原则
 
 - **本地优先** — 数据默认在自己的磁盘上（本机 SQLite）；没有账号，没有云同步，也不是订阅。
-- **单文件绿色版** — Pro 约 16.5 MB、Lite 约 11.1 MB，不登录、无广告；双击运行，删掉 exe 即卸载。
+- **单文件绿色版** — 约 16.7 MB，不登录、无广告；双击运行，删掉 exe 即卸载。
 - **可靠技术** — Tauri + Rust + React + SQLite；稳定比新潮重要。
 
 ## 技术栈
